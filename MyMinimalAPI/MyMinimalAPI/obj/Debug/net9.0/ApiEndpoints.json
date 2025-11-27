@@ -1,0 +1,177 @@
+[
+  {
+    "ContainingType": "MyMinimalAPI.Endpoints.TournamentEndpoints\u002B\u003C\u003Ec__DisplayClass0_0",
+    "Method": "\u003CMapTournamentsEndpoint\u003Eb__0",
+    "RelativePath": "Tournaments",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MyMinimalAPI.Endpoints.TournamentEndpoints\u002B\u003C\u003Ec__DisplayClass0_0",
+    "Method": "\u003CMapTournamentsEndpoint\u003Eb__1",
+    "RelativePath": "Tournaments",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newTournament",
+        "Type": "MyMinimalAPI.Models.Tournament",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MyMinimalAPI.Endpoints.TournamentEndpoints\u002B\u003C\u003Ec__DisplayClass0_0",
+    "Method": "\u003CMapTournamentsEndpoint\u003Eb__2",
+    "RelativePath": "Tournaments/{id:int}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MyMinimalAPI.Endpoints.TournamentEndpoints\u002B\u003C\u003Ec__DisplayClass0_0",
+    "Method": "\u003CMapTournamentsEndpoint\u003Eb__3",
+    "RelativePath": "Tournaments/{id:int}",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "updatedTournament",
+        "Type": "MyMinimalAPI.Models.Tournament",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MyMinimalAPI.Endpoints.TournamentEndpoints\u002B\u003C\u003Ec__DisplayClass0_0",
+    "Method": "\u003CMapTournamentsEndpoint\u003Eb__4",
+    "RelativePath": "Tournaments/{id:int}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MyMinimalAPI.Endpoints.TournamentEndpoints\u002B\u003C\u003Ec__DisplayClass0_0",
+    "Method": "\u003CMapTournamentsEndpoint\u003Eb__7",
+    "RelativePath": "Tournaments/format/{format}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "format",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MyMinimalAPI.Endpoints.TournamentEndpoints\u002B\u003C\u003Ec__DisplayClass0_0",
+    "Method": "\u003CMapTournamentsEndpoint\u003Eb__5",
+    "RelativePath": "Tournaments/maxTeams/{maxTeams:int}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "maxTeams",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MyMinimalAPI.Endpoints.TournamentEndpoints\u002B\u003C\u003Ec__DisplayClass0_0",
+    "Method": "\u003CMapTournamentsEndpoint\u003Eb__6",
+    "RelativePath": "Tournaments/name/{name}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
